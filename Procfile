@@ -1,1 +1,1 @@
-web: python aoi_chan.py
+worker: python aoi_chan.py
